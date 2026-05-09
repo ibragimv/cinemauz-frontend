@@ -1,0 +1,24 @@
+﻿{
+    "success":  true,
+    "data":  [
+                 {
+                     "id":  "134",
+                     "title":  "The boys",
+                     "poster_path":  "https://image.tmdb.org/t/p/original/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+                     "year":  2019,
+                     "genre":  [
+                                   "Ilmiy-fantastik va fantastika",
+                                   "Harakat va sarguzasht"
+                               ],
+                     "rating":  8.4,
+                     "quality":  "1080p",
+                     "is_premiere":  true
+                 }
+             ],
+    "meta":  {
+                 "total":  1,
+                 "page":  0,
+                 "limit":  20,
+                 "pages":  1
+             }
+}
